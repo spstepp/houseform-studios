@@ -99,3 +99,4 @@ footer p { margin: 0; }
   text-decoration: none;
 }
 .cta-btn a:hover { color: var(--muted); border-color: var(--muted); }
+.lede-more { margin-top: 0.75rem; }
